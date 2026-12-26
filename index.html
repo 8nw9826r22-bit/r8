@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1d2326">
+<title>M2 CS on the winter road</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud">
+  <div id="strip">
+    <div class="big"><b id="spd">0</b><i id="unit">mph</i></div>
+    <div class="big rev"><b id="rpm">0</b><i>rpm</i><span id="revbar"><span></span></span></div>
+    <div class="big"><b id="gear">N</b><i id="mode">Automatic</i></div>
+    <div id="bars">
+      <div data-l="Brake"><span id="bB"></span></div><div data-l="Throttle"><span id="bT"></span></div>
+      <div data-l="Steering" class="mid"><span id="bS"></span></div>
+    </div>
+    <div id="tells"><span id="k_turn">Signal</span><span id="k_high">High</span><span id="k_abs">ABS</span><span id="k_tc">DSC</span><span id="k_mdm">MDM</span><span id="k_esc">DSC OFF</span><span id="k_cc">Cruise</span><span id="k_hold">Hold</span><span id="k_fcm">Radar</span></div>
+  </div>
+  <div id="lap" hidden></div>
+  <div id="fps" hidden></div>
+  <table id="panel" hidden>
+    <thead><tr><th></th><th>Load N</th><th>Slip %</th><th>Slip °</th><th>Travel mm</th><th>Camber °</th><th>Grip used</th><th>Tyre °C</th><th id="brakeHead">Disc °C</th></tr></thead>
+    <tbody id="wheels"></tbody>
+    <tfoot><tr><td colspan="9"><div id="meters"><figure><canvas id="gm" width="260" height="260"></canvas><figcaption id="gnow">0.00 g</figcaption></figure><canvas id="trace" width="620" height="110"></canvas></div></td></tr><tr><td colspan="9" id="gs"></td></tr></tfoot>
+  </table>
+</div>
+<div id="msg" role="status"></div>
+
+<div id="tools">
+  <button id="tCar" title="M Setup: drive settings (O)">M Setup</button>
+  <button id="tMode" title="Automatic or sequential (M)">Mode</button>
+  <button id="tCam" title="Camera (V)">Camera</button>
+  <button id="tPanel" title="Data: g meter, loads, slip (P)">Data</button>
+  <button id="tHud" title="Hide or show the readout (T)">Hide</button>
+  <button id="tReset" title="Reset (Backspace)">Reset</button>
+  <button id="tLamps" title="Lights: L, B, comma, full stop, J">Lights</button>
+  <button id="tNight" title="Day or night (C)">Night</button>
+  <button id="tLimits" title="Limits: what the tyres are doing, and a report to send (G)">Limits</button>
+  <button id="tTests" title="Places round the loop">Places</button>
+  <button id="tAuto" title="Autodrive (Y)">Autodrive</button>
+  <button id="tSetup" title="Units, displays, temperatures, controllers, recording">Setup</button>
+  <button id="tKeys" title="Key list (K)">Keys</button>
+</div>
+
+<div id="cars" class="pop" hidden></div>
+<div id="keys" class="pop" hidden></div>
+<div id="lamps" class="pop" hidden></div>
+<div id="tests" class="pop" hidden></div>
+<div id="autod" class="pop" hidden></div>
+<div id="setup" class="pop" hidden></div>
+<div id="limits" class="pop" hidden></div>
+<div id="wait" role="status" hidden>Building this stretch of road</div>
+
+<div id="touch" hidden>
+  <div id="wheel"><span class="knob"></span><label>Steering</label></div>
+  <div id="mid">
+    <div class="row"><button id="bStart">Start</button><button id="bHand">Parking brake</button></div>
+    <div id="gate"></div>
+  </div>
+  <div id="sB" class="slide"><span class="fill"></span><label>Brake</label></div>
+  <div id="sT" class="slide"><span class="fill"></span><label>Throttle</label></div>
+</div>
+
+<div id="rotate"><p>Turn your phone sideways to drive.</p></div>
+<div id="load"><div><h1>M2 CS on the winter road</h1><p id="loadText" role="status">Loading</p><div id="track"><div id="bar"></div></div></div></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

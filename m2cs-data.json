@@ -1,0 +1,2787 @@
+{
+ "car": {
+  "id": "m2cs",
+  "name": "2026 BMW M2 CS",
+  "short": "M2 CS",
+  "model": "m2cs.glb",
+  "redline": 7200,
+  "revMax": 8000
+ },
+ "sources": {
+  "BMW": "BMW press release \"The new 2026 BMW M2 CS\", press.bmwgroup.com/usa, T0450429EN_US, with its technical table (read 26 Dec 2026)",
+  "M2PDF": "BMW Media information 10/2022, BMW M2 technical data (seen as a search extract: track 1617/1605 mm, steering ratio 15.0, turning circle 11.9 m)",
+  "MAN": "BMW M2 owner's manual 2024 (billswebspace.com copy): M Setup, M MODE, Drivelogic, DSC, M Dynamic Mode, M Traction Control 0 to 10, launch control, shift lights, lights, cruise control",
+  "CD": "Car and Driver, \"A Small Getaway: 2026 BMW M2 CS Tested\", figures as repeated by Yahoo Autos and opencarindex.com. The article itself was not read",
+  "CDLL": "Car and Driver Lightning Lap 2026 (AOL copy): 3729 lb as weighed, on Cup 2 R tyres",
+  "EDM": "Edmunds, \"Tested: 2026 BMW M2 CS\", Mar 2026: 3718 lb, 0-60 in 3.8 s, quarter mile 11.4 s at 126.1 mph, 60-0 in 110 ft, 1.07 g on a 200 ft skidpad, Pilot Sport Cup 2",
+  "MT": "MotorTrend, 2026 BMW M2 CS (Yahoo extract): 3699 lb with ceramic brakes, quarter mile 11.2 s at 127.1 mph, 60-0 under 100 ft",
+  "FL": "fastestlaps.com BMW M2 CS (G87): user-submitted figures without a named test, incl. 53:47 weight split, 33 kg lift at 200 km/h, in-gear times",
+  "CF": "carfolio.com 2024 BMW M2: Cd 0.34, frontal area 2.28 m^2",
+  "SPR": "Turner Motorsport / EMD Auto: measured stock G87 springs, 186 lb/in front and 608 lb/in rear (standard M2, not the CS)",
+  "FARK": "Bimmerpost \"BMW M2/M3/M4 Suspension Deep Dive\": F87 motion ratios 0.95 front, 0.6375 rear spring",
+  "ALN": "Bimmerpost \"M2 CS alignment specs\" (search extract): stock CS front camber -2 deg 15 min; rear camber and toe as on the M2",
+  "DISC": "Genuine BMW part listings (ECS Tuning, Pelican): 380 x 36 mm front, 370 x 24 mm rear, six-piston and single-piston calipers",
+  "GEO": "Measured on the 3D model by Ddiaz Design",
+  "STD": "Standard physical constants and weather",
+  "UN": "UN regulations R48 and R148 for vehicle lamps, limits as recalled, not read again for this version",
+  "EST": "Not sourced: engineering estimate, method in the note",
+  "FIT": "Chosen so the simulated car matches the road tests listed under references",
+  "AUREL": "AUREL proving ground, polygonaurel.cz: Belgian pave section 70 x 4 m",
+  "ISO": "ISO 8608 road classes: geometric means 16, 64, 256, 1024 x 10^-6 m^3 for A-D at 0.1 cycle/m, slope -2 (doi mdpi 2076-3417/16/23/11622; etrr.springeropen.com 10.1007/s12544-013-0127-8); band 0.011-2.83 cycle/m",
+  "WATTS": "Watts hump, 3.7 m x 100 mm circular arc (TRRL LR 597, 1973, trl.co.uk)",
+  "TRL417": "TRL Report 417 (trl.co.uk): 75 mm humps, 3.7 m sinusoidal and round-top, 8 m flat-top with 1 m ramps",
+  "TRANSP": "Transpolis La Valbonne proving ground, transpolis.fr/la-valbonne: published dimensions of potholes, washboard, manhole covers and twist blocks"
+ },
+ "parameters": {
+  "env": {
+   "g": {
+    "value": 9.80665,
+    "unit": "m/s^2",
+    "status": "measured",
+    "source": "STD",
+    "note": "Standard gravity"
+   },
+   "rho": {
+    "value": 1.2,
+    "unit": "kg/m^3",
+    "status": "measured",
+    "source": "STD",
+    "note": "Sea level, 21 °C, no wind"
+   },
+   "p0": {
+    "value": 101325,
+    "unit": "Pa",
+    "status": "measured",
+    "source": "STD",
+    "note": "Sea-level standard pressure"
+   },
+   "T0": {
+    "value": 294.15,
+    "unit": "K",
+    "status": "measured",
+    "source": "STD",
+    "note": "21 °C"
+   }
+  },
+  "mass": {
+   "kerb": {
+    "value": 1691,
+    "unit": "kg",
+    "status": "measured",
+    "source": "CDLL",
+    "note": "3729 lb as weighed with a full tank. BMW quotes 3770 lb, Edmunds weighed 3718, MotorTrend 3699"
+   },
+   "fuelTank": {
+    "value": 51.9,
+    "unit": "L",
+    "status": "measured",
+    "source": "BMW",
+    "note": "13.7 US gallons"
+   },
+   "fuelFill": {
+    "value": 0.5,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Half a tank. The timed tests run with a full one"
+   },
+   "fuelDensity": {
+    "value": 0.745,
+    "unit": "kg/L",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "fuelPos": {
+    "value": [
+     -2.35,
+     0,
+     0.38
+    ],
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "driver": {
+    "value": 75,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "driverPos": {
+    "value": [
+     -1.62,
+     0.375,
+     0.5
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "GEO",
+    "note": "Driver seat of the model"
+   },
+   "rearFractionKerb": {
+    "value": 0.47,
+    "unit": "-",
+    "status": "measured",
+    "source": "FL",
+    "note": "53:47. BMW quotes no split for the CS"
+   },
+   "cgHeight": {
+    "value": 0.505,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Usual for a coupe 1.40 m tall with a carbon roof"
+   },
+   "inertiaRoll": {
+    "value": 560,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "inertiaPitch": {
+    "value": 2560,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "inertiaYaw": {
+    "value": 2780,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST",
+    "note": "0.88 x mass x front arm x rear arm"
+   },
+   "inertiaRefMass": {
+    "value": 1691,
+    "unit": "kg",
+    "status": "derived",
+    "source": "EST"
+   },
+   "unsprungFront": {
+    "value": 46,
+    "unit": "kg per wheel",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Forged wheel 10, tyre 12, disc 11, caliper and half the arms and strut"
+   },
+   "unsprungRear": {
+    "value": 48,
+    "unit": "kg per wheel",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "wheelDiametral": {
+    "value": 1.05,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST"
+   }
+  },
+  "geom": {
+   "wheelbase": {
+    "value": 2.747,
+    "unit": "m",
+    "status": "measured",
+    "source": "BMW",
+    "note": "108.1 in"
+   },
+   "trackFront": {
+    "value": 1.617,
+    "unit": "m",
+    "status": "measured",
+    "source": "M2PDF",
+    "note": "Standard M2"
+   },
+   "trackRear": {
+    "value": 1.605,
+    "unit": "m",
+    "status": "measured",
+    "source": "M2PDF",
+    "note": "Standard M2"
+   },
+   "length": {
+    "value": 4.587,
+    "unit": "m",
+    "status": "measured",
+    "source": "BMW",
+    "note": "180.6 in"
+   },
+   "width": {
+    "value": 1.887,
+    "unit": "m",
+    "status": "measured",
+    "source": "BMW",
+    "note": "74.3 in without mirrors"
+   },
+   "height": {
+    "value": 1.394,
+    "unit": "m",
+    "status": "measured",
+    "source": "BMW",
+    "note": "54.9 in"
+   },
+   "torsion": {
+    "value": 38000,
+    "unit": "N m/deg",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Twisting stiffness of the body"
+   }
+  },
+  "tyre": {
+   "size": {
+    "value": "Front 275/35 ZR19, rear 285/30 ZR20, Michelin Pilot Sport Cup 2",
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW",
+    "note": "Edmunds names the Cup 2"
+   },
+   "pressureFront": {
+    "value": 220000,
+    "unit": "Pa",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Set cold at 20 °C. The air warms with the tyre and the pressure rises"
+   },
+   "pressureRear": {
+    "value": 230000,
+    "unit": "Pa",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "r0": {
+    "value": 0.3376,
+    "unit": "m",
+    "status": "derived",
+    "source": "BMW",
+    "note": "From the size"
+   },
+   "rollingRadius": {
+    "value": 0.331,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "0.98 x free radius"
+   },
+   "crownRadius": {
+    "value": 0.45,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "kzBase": {
+    "value": 60000,
+    "unit": "N/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "kzSlope": {
+    "value": 0.88,
+    "unit": "N/m per Pa",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "cz": {
+    "value": 250,
+    "unit": "N s/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "kLat": {
+    "value": 270000,
+    "unit": "N/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "Fz0": {
+    "value": 4600,
+    "unit": "N",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "p0": {
+    "value": 270000,
+    "unit": "Pa",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Reference: warm pressure"
+   },
+   "corneringCoeff": {
+    "value": 17.2,
+    "unit": "1/rad",
+    "status": "estimated",
+    "source": "EST",
+    "note": "0.30 per degree at the reference load, usual for this kind of tyre. Michelin publishes nothing"
+   },
+   "loadPeak": {
+    "value": 2.2,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "camberFraction": {
+    "value": 0.06,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "longCoeff": {
+    "value": 31.0,
+    "unit": "1/unit slip",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "muX": {
+    "value": 1.15,
+    "unit": "-",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Peak grip lengthways at the reference load, front tyres with 2.25 degrees of camber. Fitted to the braking tests"
+   },
+   "muY": {
+    "value": 1.22,
+    "unit": "-",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Peak grip sideways. Fitted to the skidpad tests"
+   },
+   "muLoad": {
+    "value": 0.09,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "muSpeed": {
+    "value": 0.003,
+    "unit": "s/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "shapeC": {
+    "value": 1.42,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Sliding friction about 79% of peak"
+   },
+   "shapeE": {
+    "value": -0.4,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "relaxLat": {
+    "value": 0.42,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "relaxLong": {
+    "value": 0.12,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "treadWidth": {
+    "value": 0.25,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "trailFraction": {
+    "value": 0.33,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "crr0": {
+    "value": 0.0115,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "crr2": {
+    "value": 1e-06,
+    "unit": "s^2/m^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "crrPressureExp": {
+    "value": 0.3,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "scrubFactor": {
+    "value": 1.0,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "scrubAngle": {
+    "value": 0.09,
+    "unit": "rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "carcassDamping": {
+    "value": 0.12,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "spinInertiaFront": {
+    "value": 1.45,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Wheel, tyre and disc"
+   },
+   "spinInertiaRear": {
+    "value": 1.6,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "camLength": {
+    "value": 1.0,
+    "unit": "x free radius",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Half-length of the elliptical cams that filter the road through the tyre"
+   },
+   "camHeight": {
+    "value": 1.0,
+    "unit": "x free radius",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "camPower": {
+    "value": 1.8,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Published starting values for modern tyres"
+   },
+   "camSpacing": {
+    "value": 0.8,
+    "unit": "x patch length",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "rimGap": {
+    "value": 0.075,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "rimStiffness": {
+    "value": 2000000.0,
+    "unit": "N/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "tempBest": {
+    "value": 80,
+    "unit": "deg C",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Track-biased road tyre"
+   },
+   "tempWidth": {
+    "value": 62,
+    "unit": "K",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Grip falls by 10% this far from the best temperature"
+   },
+   "tempSoften": {
+    "value": 0.0035,
+    "unit": "1/K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "heatSurface": {
+    "value": 2600,
+    "unit": "J/K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "heatCore": {
+    "value": 9500,
+    "unit": "J/K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "heatLink": {
+    "value": 32,
+    "unit": "W/K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "heatAir": {
+    "value": [
+     8,
+     1.7
+    ],
+    "unit": "W/K; W s/(K m)",
+    "status": "estimated",
+    "source": "EST"
+   }
+  },
+  "tyreRear": {
+   "r0": {
+    "value": 0.3395,
+    "unit": "m",
+    "status": "derived",
+    "source": "BMW",
+    "note": "From the size"
+   },
+   "muX": {
+    "value": 1.3,
+    "unit": "-",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Fitted to the standing-start tests, which are made on sticky, warmed tyres"
+   },
+   "rollingRadius": {
+    "value": 0.333,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "Fz0": {
+    "value": 4600,
+    "unit": "N",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "kzBase": {
+    "value": 62000,
+    "unit": "N/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "kzSlope": {
+    "value": 0.9,
+    "unit": "N/m per Pa",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "kLat": {
+    "value": 280000,
+    "unit": "N/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "corneringCoeff": {
+    "value": 18.4,
+    "unit": "1/rad",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Lower sidewall, wider rim"
+   },
+   "treadWidth": {
+    "value": 0.265,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "rimGap": {
+    "value": 0.068,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   }
+  },
+  "front": {
+   "layout": {
+    "value": "strut",
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW",
+    "note": "Double-joint spring struts in aluminium"
+   },
+   "lowerInner": {
+    "value": [
+     0.335,
+     0.185
+    ],
+    "unit": "m from centre line, above ground",
+    "status": "estimated",
+    "source": "EST",
+    "note": "No drawing found. The two lower links are treated as one arm at their joint pivot"
+   },
+   "lowerOuter": {
+    "value": [
+     0.745,
+     0.15
+    ],
+    "unit": "m from centre line, above ground",
+    "status": "estimated",
+    "source": "EST",
+    "note": "No drawing found. The two lower links are treated as one arm at their joint pivot"
+   },
+   "strutTop": {
+    "value": [
+     0.6,
+     0.8
+    ],
+    "unit": "m from centre line, above ground",
+    "status": "estimated",
+    "source": "EST",
+    "note": "No drawing found. The two lower links are treated as one arm at their joint pivot"
+   },
+   "sideArm": {
+    "value": 3.2,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Side view: the wheel swings about a point this far behind it"
+   },
+   "sideHeight": {
+    "value": 0.17,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "and this high. About 20% anti-dive"
+   },
+   "wheelRate": {
+    "value": 29400,
+    "unit": "N/m",
+    "status": "derived",
+    "source": "SPR",
+    "note": "186 lb/in x motion ratio 0.95 squared (FARK, older M2). CS springs differ by an amount BMW does not state"
+   },
+   "arb": {
+    "value": 26000,
+    "unit": "N/m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Force per metre of left-right difference"
+   },
+   "bumpTravel": {
+    "value": 0.075,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "droopTravel": {
+    "value": 0.08,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "damperBump": {
+    "value": 1900,
+    "unit": "N s/m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "At the wheel, Sport setting; the electronics multiply it"
+   },
+   "damperRebound": {
+    "value": 3500,
+    "unit": "N s/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "camber": {
+    "value": -2.25,
+    "unit": "deg",
+    "status": "measured",
+    "source": "ALN",
+    "note": "2 deg 15 min. The standard M2 has 1 deg 40 min"
+   },
+   "caster": {
+    "value": 7.0,
+    "unit": "deg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "kpi": {
+    "value": 13.0,
+    "unit": "deg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "scrub": {
+    "value": 0.012,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "toeTotal": {
+    "value": 0.14,
+    "unit": "deg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "compSteer": {
+    "value": 0.045,
+    "unit": "deg/kN",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Bushes flex: side force turns the wheel out of the corner"
+   }
+  },
+  "rear": {
+   "layout": {
+    "value": "fivelink",
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW",
+    "note": "Five links in aluminium and steel, subframe bolted rigidly to the body. Modelled as the two arms that give the same movement"
+   },
+   "upperInner": {
+    "value": [
+     0.43,
+     0.455
+    ],
+    "unit": "m from centre line, above ground",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "upperOuter": {
+    "value": [
+     0.69,
+     0.49
+    ],
+    "unit": "m from centre line, above ground",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "lowerInner": {
+    "value": [
+     0.25,
+     0.19
+    ],
+    "unit": "m from centre line, above ground",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "lowerOuter": {
+    "value": [
+     0.72,
+     0.17
+    ],
+    "unit": "m from centre line, above ground",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "sideArm": {
+    "value": 2.3,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Side view: the wheel swings about a point this far ahead of it"
+   },
+   "sideHeight": {
+    "value": 0.57,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "and this high. About 55% anti-squat"
+   },
+   "wheelRate": {
+    "value": 43300,
+    "unit": "N/m",
+    "status": "derived",
+    "source": "SPR",
+    "note": "608 lb/in x motion ratio 0.6375 squared (FARK, older M2)"
+   },
+   "arb": {
+    "value": 13500,
+    "unit": "N/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "bumpTravel": {
+    "value": 0.08,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "droopTravel": {
+    "value": 0.08,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "damperBump": {
+    "value": 2300,
+    "unit": "N s/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "damperRebound": {
+    "value": 4100,
+    "unit": "N s/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "damperDigression": {
+    "value": 0.8,
+    "unit": "s/m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Both axles"
+   },
+   "camber": {
+    "value": -1.6,
+    "unit": "deg",
+    "status": "estimated",
+    "source": "ALN",
+    "note": "Owners report about 1.6 to 1.8 on the M2, and the same on the CS"
+   },
+   "toeTotal": {
+    "value": 0.28,
+    "unit": "deg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "compSteer": {
+    "value": -0.02,
+    "unit": "deg/kN",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Negative: side force adds a little toe-in"
+   },
+   "bumpStopRate": {
+    "value": 90000,
+    "unit": "N/m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "bumpStopLength": {
+    "value": [
+     0.04,
+     0.012
+    ],
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Long soft bump stops, as measured on the earlier M2 (FARK)"
+   }
+  },
+  "steer": {
+   "ratio": {
+    "value": 15.0,
+    "unit": ":1",
+    "status": "measured",
+    "source": "M2PDF",
+    "note": "At the straight-ahead position"
+   },
+   "turns": {
+    "value": 2.5,
+    "unit": "turns",
+    "status": "estimated",
+    "source": "EST",
+    "note": "The rack is variable: quicker away from the middle. Total not published"
+   },
+   "lockInner": {
+    "value": 39.0,
+    "unit": "deg",
+    "status": "derived",
+    "source": "M2PDF",
+    "note": "From the 11.9 m turning circle"
+   },
+   "lockOuter": {
+    "value": 30.6,
+    "unit": "deg",
+    "status": "derived",
+    "source": "M2PDF"
+   },
+   "wheelInertia": {
+    "value": 0.032,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "friction": {
+    "value": 0.3,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "damping": {
+    "value": 0.13,
+    "unit": "N m s/rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "knuckleInertia": {
+    "value": 1.5,
+    "unit": "kg m^2 per wheel",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "armStiffness": {
+    "value": 120,
+    "unit": "N m/rad",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Driver's grip on the wheel"
+   },
+   "armDamping": {
+    "value": 6,
+    "unit": "N m s/rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "armTorque": {
+    "value": 30,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST"
+   }
+  },
+  "brake": {
+   "type": {
+    "value": "disc",
+    "unit": "-",
+    "status": "measured",
+    "source": "DISC",
+    "note": "M Compound: 380 x 36 mm six-piston front, 370 x 24 mm single-piston rear"
+   },
+   "radiusFront": {
+    "value": 0.159,
+    "unit": "m",
+    "status": "derived",
+    "source": "DISC"
+   },
+   "radiusRear": {
+    "value": 0.158,
+    "unit": "m",
+    "status": "derived",
+    "source": "DISC"
+   },
+   "pistonAreaFront": {
+    "value": 0.0031,
+    "unit": "m^2",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Per side"
+   },
+   "pistonAreaRear": {
+    "value": 0.00185,
+    "unit": "m^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "masterDia": {
+    "value": 0.0254,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "pedalRatio": {
+    "value": 4.0,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "pedalForceMax": {
+    "value": 500,
+    "unit": "N",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "servo": {
+    "value": 3.4,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Electric booster"
+   },
+   "hydraulicEff": {
+    "value": 0.95,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "mu0": {
+    "value": 0.42,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "fadePerK": {
+    "value": 0.0005,
+    "unit": "1/K",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Pad friction lost above the temperature below"
+   },
+   "fadeFrom": {
+    "value": 480,
+    "unit": "deg C",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "discMassFront": {
+    "value": 11.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "discMassRear": {
+    "value": 8.5,
+    "unit": "kg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "discCp": {
+    "value": 520,
+    "unit": "J/(kg K)",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Cast iron, warm"
+   },
+   "coolA": {
+    "value": 10.0,
+    "unit": "W/K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "coolB": {
+    "value": 3.0,
+    "unit": "W s/(K m)",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "radiate": {
+    "value": 0.12,
+    "unit": "m^2",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Glowing surface x emissivity"
+   },
+   "lag": {
+    "value": 0.03,
+    "unit": "s",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "handbrakeTorque": {
+    "value": 1500,
+    "unit": "N m per rear wheel",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Electric motors on the rear calipers"
+   }
+  },
+  "aero": {
+   "area": {
+    "value": 2.28,
+    "unit": "m^2",
+    "status": "measured",
+    "source": "CF"
+   },
+   "cd": {
+    "value": 0.34,
+    "unit": "-",
+    "status": "measured",
+    "source": "CF",
+    "note": "Standard M2"
+   },
+   "clFront": {
+    "value": 0.03,
+    "unit": "-",
+    "status": "derived",
+    "source": "FL",
+    "note": "33 kg of lift at 200 km/h in all; the split between the axles is a guess"
+   },
+   "clRear": {
+    "value": 0.047,
+    "unit": "-",
+    "status": "derived",
+    "source": "FL"
+   },
+   "cySlope": {
+    "value": 1.9,
+    "unit": "1/rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "cnSlope": {
+    "value": 0.4,
+    "unit": "1/rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "clRoll": {
+    "value": 0.1,
+    "unit": "1/rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "centreHeight": {
+    "value": 0.52,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "crossflow": {
+    "value": 0.6,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   }
+  },
+  "engine": {
+   "displacement": {
+    "value": 0.002993,
+    "unit": "m^3",
+    "status": "measured",
+    "source": "BMW",
+    "note": "S58, straight six, 84 x 90 mm, 9.3:1, two turbochargers"
+   },
+   "axis": {
+    "value": [
+     1,
+     0,
+     0
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "rpmPoints": {
+    "value": [
+     0,
+     500,
+     800,
+     1000,
+     1500,
+     2000,
+     2400,
+     2750,
+     3500,
+     4500,
+     5300,
+     5730,
+     6000,
+     6250,
+     6600,
+     7000,
+     7300
+    ],
+    "unit": "rev/min",
+    "status": "derived",
+    "source": "BMW"
+   },
+   "torqueNet": {
+    "value": [
+     180,
+     240,
+     270,
+     300,
+     390,
+     490,
+     585,
+     650,
+     650,
+     650,
+     650,
+     650,
+     621,
+     596,
+     560,
+     512,
+     455
+    ],
+    "unit": "N m",
+    "status": "derived",
+    "source": "BMW",
+    "note": "650 N m from 2750 to 5730 rpm and 390 kW (596 N m) at 6250. The rest is a smooth curve"
+   },
+   "installed": {
+    "value": 1.0,
+    "unit": "-",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Share of the claimed output used"
+   },
+   "boost": {
+    "value": [
+     1.35,
+     1.35,
+     1.35,
+     1.35,
+     1.35,
+     1.35,
+     1.35,
+     1.35,
+     1.35,
+     1.35,
+     1.35,
+     1.33,
+     1.3,
+     1.27,
+     1.22,
+     1.12,
+     1.0
+    ],
+    "unit": "bar above atmosphere",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Limit held by the wastegates. 650 N m from 3 L needs about this much"
+   },
+   "venturiDia": {
+    "value": 0.08,
+    "unit": "m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Throttle body"
+   },
+   "venturiCount": {
+    "value": 1,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "throttleCd": {
+    "value": 0.9,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "throttleLag": {
+    "value": 0.045,
+    "unit": "s",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Electric throttle and variable valve lift"
+   },
+   "volEff": {
+    "value": 0.9,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "manifoldVolume": {
+    "value": 0.006,
+    "unit": "m^3",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "residual": {
+    "value": 0.1,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "fmep": {
+    "value": [
+     80000,
+     12000,
+     4200
+    ],
+    "unit": "Pa; per 1000 rpm; per (1000 rpm)^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "fanTorque4000": {
+    "value": 5,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Pumps and alternator"
+   },
+   "inertia": {
+    "value": 0.21,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Forged crank, flex plate and converter pump"
+   },
+   "idleRpm": {
+    "value": 720,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "idleControl": {
+    "value": [
+     0.0025,
+     0.0022
+    ],
+    "unit": "1/rpm; 1/(rpm s)",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "limiter": {
+    "value": 7200,
+    "unit": "rev/min",
+    "status": "measured",
+    "source": "BMW"
+   },
+   "parkLimit": {
+    "value": 5000,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Limit out of gear at a standstill"
+   },
+   "fireLow": {
+    "value": 300,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "fireFull": {
+    "value": 550,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "breakaway": {
+    "value": 60,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "starterStall": {
+    "value": 260,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "starterFree": {
+    "value": 280,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "primeTurns": {
+    "value": 2.0,
+    "unit": "rev",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "throttleClosed": {
+    "value": 0.1,
+    "unit": "rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "crankFire": {
+    "value": 0.8,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "retardHeat": {
+    "value": [
+     0.18,
+     0.9
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Launch control retards the spark: torque lost, turbine power gained"
+   },
+   "turboInertia": {
+    "value": 5e-05,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Both rotors together"
+   },
+   "turboSpeed": {
+    "value": 128000,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Shaft speed that gives 1 bar"
+   },
+   "turbineFlow": {
+    "value": 0.15,
+    "unit": "kg/s",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Exhaust flow that puts 0.6 bar across the turbines"
+   },
+   "exhaustTemp": {
+    "value": 1150,
+    "unit": "K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "turboEff": {
+    "value": [
+     0.74,
+     0.7
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "coldFriction": {
+    "value": 0.9,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Extra friction with oil at 20 °C"
+   },
+   "enrich": {
+    "value": 0.1,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Extra petrol near full load"
+   },
+   "heatShare": {
+    "value": [
+     0.22,
+     0.045
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Share of the heat of the petrol that reaches coolant and oil"
+   },
+   "heatCapacity": {
+    "value": [
+     48000,
+     15000
+    ],
+    "unit": "J/K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "radiator": {
+    "value": [
+     500,
+     60
+    ],
+    "unit": "W/K; W s/(K m)",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "oilCooler": {
+    "value": [
+     90,
+     14
+    ],
+    "unit": "W/K; W s/(K m)",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "oilLink": {
+    "value": 120,
+    "unit": "W/K",
+    "status": "estimated",
+    "source": "EST"
+   }
+  },
+  "drive": {
+   "type": {
+    "value": "torque converter automatic",
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW",
+    "note": "8-speed M Steptronic (ZF GA8HP76 per BimmerWorld)"
+   },
+   "gears": {
+    "value": [
+     5.0,
+     3.2,
+     2.143,
+     1.72,
+     1.313,
+     1.0,
+     0.823,
+     0.64
+    ],
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW"
+   },
+   "reverse": {
+    "value": 3.478,
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW"
+   },
+   "final": {
+    "value": 3.154,
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW"
+   },
+   "meshEff": {
+    "value": [
+     0.955,
+     0.96,
+     0.965,
+     0.965,
+     0.965,
+     0.975,
+     0.965,
+     0.96
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Gearbox and axle together"
+   },
+   "spinDrag0": {
+    "value": 2.0,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "spinDrag1": {
+    "value": 0.008,
+    "unit": "N m s/rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "pumpDrag": {
+    "value": 6,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Gearbox oil pump, driven by the engine"
+   },
+   "axleDrag": {
+    "value": [
+     14,
+     0.35
+    ],
+    "unit": "N m; N m s/rad, both rear wheels together",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "inputInertia": {
+    "value": 0.045,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "propInertia": {
+    "value": 0.01,
+    "unit": "kg m^2",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "sideInertia": {
+    "value": 0.06,
+    "unit": "kg m^2 per side",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "shaftStiffness": {
+    "value": 13500,
+    "unit": "N m/rad per side",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Half shafts and tyre-side couplings: the drive line winds up and springs back"
+   },
+   "shaftDamping": {
+    "value": 22,
+    "unit": "N m s/rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "convStall": {
+    "value": 0.0052,
+    "unit": "N m/(rad/s)^2",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Converter capacity: stalls near 3000 rpm with 600 N m"
+   },
+   "convSpeed": {
+    "value": [
+     0,
+     0.5,
+     0.7,
+     0.85,
+     0.95,
+     1
+    ],
+    "unit": "turbine / pump speed",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "convCapacity": {
+    "value": [
+     1,
+     1,
+     0.96,
+     0.82,
+     0.42,
+     0
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "convRatio": {
+    "value": [
+     1.85,
+     1.42,
+     1.2,
+     1.02,
+     1,
+     1
+    ],
+    "unit": "torque multiplied",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "convCoast": {
+    "value": 0.6,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "diffType": {
+    "value": "active M differential",
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW"
+   },
+   "lsdPreload": {
+    "value": 50,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "lsdPower": {
+    "value": 0.06,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "lsdCoast": {
+    "value": 0.04,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "lockMax": {
+    "value": 2200,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Most the electric motor can add"
+   }
+  },
+  "elec": {
+   "names": {
+    "value": "See MENU in electronics.js",
+    "unit": "-",
+    "status": "measured",
+    "source": "MAN",
+    "note": "The menus and their steps are the car's. The numbers behind them are estimates"
+   },
+   "pedal": {
+    "value": [
+     [
+      0.55,
+      1.5
+     ],
+     [
+      0.85,
+      1.15
+     ],
+     [
+      1.0,
+      0.85
+     ]
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Engine EFFICIENT, SPORT, SPORT PLUS: how the pedal opens the throttle. Full pedal is full throttle in all three"
+   },
+   "logic": {
+    "value": [
+     {
+      "pause": 0.9,
+      "up": [
+       1700,
+       2.0
+      ],
+      "low": [
+       1050,
+       0.36,
+       250
+      ],
+      "fill": 0.1,
+      "ramp": 0.09,
+      "sync": 0.24,
+      "cut": 0.55,
+      "soft": 1.0,
+      "lockAt": 1250
+     },
+     {
+      "pause": 0.55,
+      "up": [
+       2300,
+       1.5
+      ],
+      "low": [
+       1350,
+       0.46,
+       900
+      ],
+      "fill": 0.07,
+      "ramp": 0.05,
+      "sync": 0.16,
+      "cut": 0.75,
+      "soft": 0.6,
+      "lockAt": 1300
+     },
+     {
+      "pause": 0.35,
+      "up": [
+       3300,
+       1.1
+      ],
+      "low": [
+       1900,
+       0.55,
+       1700
+      ],
+      "fill": 0.045,
+      "ramp": 0.03,
+      "sync": 0.13,
+      "cut": 0.92,
+      "soft": 0.25,
+      "lockAt": 1400
+     }
+    ],
+    "unit": "rpm; s",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Drivelogic 1, 2, 3"
+   },
+   "upMax": {
+    "value": 7050,
+    "unit": "rev/min",
+    "status": "measured",
+    "source": "BMW",
+    "note": "Changes up just before the red line"
+   },
+   "downMax": {
+    "value": 6700,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "lockMax": {
+    "value": 900,
+    "unit": "N m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Lock-up clutch"
+   },
+   "damper": {
+    "value": [
+     0.68,
+     1.0,
+     1.38
+    ],
+    "unit": "x",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Chassis COMFORT, SPORT, SPORT PLUS"
+   },
+   "sky": {
+    "value": [
+     0.55,
+     0.45
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Added when a damper can calm the body, and share taken off when it would only pass on a bump"
+   },
+   "diff": {
+    "value": [
+     0.8,
+     1.0,
+     1.1
+    ],
+    "unit": "x",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "diffGain": {
+    "value": [
+     500,
+     140
+    ],
+    "unit": "N m; N m s/rad",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "steerAssist": {
+    "value": [
+     6.0,
+     3.6
+    ],
+    "unit": "x",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Steering COMFORT, SPORT"
+   },
+   "steerFade": {
+    "value": 22,
+    "unit": "m/s",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Servotronic: assistance halves at this speed"
+   },
+   "brakeGain": {
+    "value": [
+     1.0,
+     1.3
+    ],
+    "unit": "x",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Brake COMFORT, SPORT: pressure for the same pedal"
+   },
+   "absSlip": {
+    "value": [
+     0.07,
+     0.12
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "absRates": {
+    "value": [
+     260000000.0,
+     90000000.0
+    ],
+    "unit": "Pa/s",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "absCycle": {
+    "value": 0.005,
+    "unit": "s",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "absBand": {
+    "value": [
+     0.75,
+     1.15
+    ],
+    "unit": "m/s",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Smallest speed errors that count, so sensor error at walking pace is not taken for a locking wheel"
+   },
+   "absMinSpeed": {
+    "value": 1.4,
+    "unit": "m/s",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "rearShare": {
+    "value": 1.0,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "tcSlip": {
+    "value": [
+     0.068,
+     0.115
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "DSC ON, M Dynamic Mode"
+   },
+   "mtc": {
+    "value": [
+     0.2,
+     0.045
+    ],
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Wheel slip allowed at step 1 and at step 10. The manual says 0 is none and 10 the most support"
+   },
+   "launchSlip": {
+    "value": 0.092,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "tcGain": {
+    "value": [
+     6.0,
+     30.0
+    ],
+    "unit": "-; 1/s",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "cutLag": {
+    "value": 0.015,
+    "unit": "s",
+    "status": "estimated",
+    "source": "EST",
+    "note": "BMW does this in the engine computer, which is quicker"
+   },
+   "yawModel": {
+    "value": [
+     0.0028,
+     1.0
+    ],
+    "unit": "s^2/m; share of grip",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "yawError": {
+    "value": [
+     0.07,
+     0.22
+    ],
+    "unit": "rad/s",
+    "status": "estimated",
+    "source": "EST",
+    "note": "DSC ON, M Dynamic Mode"
+   },
+   "betaMax": {
+    "value": [
+     5,
+     13
+    ],
+    "unit": "deg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "escGain": {
+    "value": [
+     30000000.0,
+     0.25
+    ],
+    "unit": "Pa per rad/s; s",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "escMax": {
+    "value": 9000000.0,
+    "unit": "Pa",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "launchRpm": {
+    "value": 2900,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "launchShift": {
+    "value": 7000,
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "vMax": {
+    "value": 83.9,
+    "unit": "m/s",
+    "status": "measured",
+    "source": "BMW",
+    "note": "188 mph, limited electronically"
+   },
+   "parkTime": {
+    "value": 0.8,
+    "unit": "s",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "cruise": {
+    "value": [
+     0.35,
+     0.12
+    ],
+    "unit": "per m/s; per m",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "fcm": {
+    "value": [
+     2.2,
+     1.25,
+     8.5,
+     2.2,
+     140
+    ],
+    "unit": "s; s; m/s^2; rad/s; m",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Forward collision mitigation: warns, brakes lightly, brakes fully when only that will do; steering quickly overrides; radar range"
+   }
+  },
+  "pilot": {
+   "preview": {
+    "value": 0.55,
+    "unit": "s",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Autodrive robot"
+   },
+   "yaw": {
+    "value": 0.12,
+    "unit": "-",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Autodrive robot"
+   },
+   "understeer": {
+    "value": 0.0018,
+    "unit": "rad s^2/m",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Autodrive robot"
+   },
+   "grip": {
+    "value": 0.74,
+    "unit": "-",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Autodrive robot"
+   },
+   "brake": {
+    "value": 0.7,
+    "unit": "-",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Autodrive robot"
+   },
+   "use": {
+    "value": 0.84,
+    "unit": "-",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Autodrive robot"
+   },
+   "fullBrake": {
+    "value": 10.3,
+    "unit": "m/s^2",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Autodrive robot"
+   },
+   "margin": {
+    "value": 0.6,
+    "unit": "m",
+    "status": "derived",
+    "source": "FIT",
+    "note": "Autodrive robot"
+   }
+  },
+  "body": {
+   "hull": {
+    "value": [
+     [
+      0.95,
+      0.55,
+      0.16
+     ],
+     [
+      0.72,
+      0.9,
+      0.2
+     ],
+     [
+      -3.68,
+      0.55,
+      0.4
+     ],
+     [
+      -3.45,
+      0.9,
+      0.45
+     ],
+     [
+      -0.6,
+      0.94,
+      0.45
+     ],
+     [
+      -2.0,
+      0.94,
+      0.5
+     ],
+     [
+      -1.0,
+      0.55,
+      1.22
+     ],
+     [
+      -2.4,
+      0.52,
+      1.2
+     ],
+     [
+      -1.75,
+      0.35,
+      1.385
+     ],
+     [
+      0.8,
+      0.6,
+      0.13
+     ],
+     [
+      -0.45,
+      0.62,
+      0.122
+     ],
+     [
+      -1.35,
+      0.65,
+      0.122
+     ],
+     [
+      -2.2,
+      0.62,
+      0.122
+     ],
+     [
+      -3.3,
+      0.55,
+      0.2
+     ],
+     [
+      -1.35,
+      0.05,
+      0.135
+     ]
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "GEO"
+   },
+   "nose": {
+    "value": 0.95,
+    "unit": "m ahead of the front axle",
+    "status": "derived",
+    "source": "GEO"
+   },
+   "clearance": {
+    "value": 0.119,
+    "unit": "m",
+    "status": "measured",
+    "source": "BMW",
+    "note": "4.7 in"
+   },
+   "friction": {
+    "value": 0.35,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "wallStiffness": {
+    "value": 5000000.0,
+    "unit": "N/m per point",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Numerical: a near-rigid wall. Crush is not modelled"
+   },
+   "roadStiffness": {
+    "value": 400000.0,
+    "unit": "N/m per point",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "rebound": {
+    "value": 0.02,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   }
+  },
+  "track": {
+   "width": {
+    "value": 4.0,
+    "unit": "m",
+    "source": "AUREL",
+    "status": "measured",
+    "uncertainty": "±5%",
+    "note": "Lane width"
+   },
+   "isoGd": {
+    "value": [
+     1.6e-05,
+     6.4e-05,
+     0.000256,
+     0.001024
+    ],
+    "unit": "m^3",
+    "source": "ISO",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Roughness of classes A, B, C, D at 0.1 cycle/m (geometric means)"
+   },
+   "isoBand": {
+    "value": [
+     0.011,
+     2.83
+    ],
+    "unit": "cycle/m",
+    "source": "ISO",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "isoLength": {
+    "value": 200,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "n/a",
+    "note": "Design choice"
+   },
+   "isoCoherence": {
+    "value": 4.0,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Left and right wheel tracks share long waves: coherence = exp(-this x waves per metre). The standard does not prescribe it"
+   },
+   "humpLength": {
+    "value": 3.7,
+    "unit": "m",
+    "source": "WATTS",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "humpHeight": {
+    "value": 0.1,
+    "unit": "m",
+    "source": "WATTS",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "humpLow": {
+    "value": 0.075,
+    "unit": "m",
+    "source": "TRL417",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "flatTop": {
+    "value": [
+     8.0,
+     1.0
+    ],
+    "unit": "m",
+    "source": "TRL417",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Total length, ramp length"
+   },
+   "washHeight": {
+    "value": 0.02,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Trough to crest"
+   },
+   "washLength": {
+    "value": 140,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "washWave": {
+    "value": [
+     2.0,
+     0.4
+    ],
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "derived",
+    "uncertainty": "±5%",
+    "note": "5 to 25 Hz at 36 km/h (10 m/s) gives waves from 2.0 m down to 0.4 m"
+   },
+   "holeLength": {
+    "value": [
+     0.7,
+     1.4
+    ],
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "holeDepth": {
+    "value": [
+     0.06,
+     0.1
+    ],
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "holeTrack": {
+    "value": 100,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "coverHeight": {
+    "value": 0.017,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Six covers"
+   },
+   "coverDia": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Usual manhole size"
+   },
+   "twistHeight": {
+    "value": 0.2,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Smooth twist blocks"
+   },
+   "twistPitch": {
+    "value": 8.5,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "twistLength": {
+    "value": 30,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "twistShape": {
+    "value": 5.0,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Length of each block; shape assumed to be one raised-cosine wave"
+   },
+   "paveLength": {
+    "value": 70,
+    "unit": "m",
+    "source": "AUREL",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "paveSett": {
+    "value": [
+     0.2,
+     0.13
+    ],
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Granite sett, across x along"
+   },
+   "paveHeight": {
+    "value": 0.011,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Each sett sits up to this much above or below the mean"
+   }
+  },
+  "lights": {
+   "systemVoltage": {
+    "value": [
+     14.2,
+     12.4,
+     10.0
+    ],
+    "unit": "V",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "chargeRpm": {
+    "value": [
+     350,
+     600
+    ],
+    "unit": "rev/min",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "designVoltage": {
+    "value": 13.2,
+    "unit": "V",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "voltPower": {
+    "value": 0.0,
+    "unit": "-",
+    "status": "derived",
+    "source": "EST",
+    "note": "LED drivers hold the light steady whatever the battery does"
+   },
+   "headKind": {
+    "value": "led",
+    "unit": "-",
+    "status": "measured",
+    "source": "BMW",
+    "note": "Adaptive LED headlights"
+   },
+   "headTemp": {
+    "value": 5600,
+    "unit": "K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "bulbTemp": {
+    "value": 5800,
+    "unit": "K",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "filamentRise": {
+    "value": [
+     0.001,
+     0.001
+    ],
+    "unit": "s",
+    "status": "estimated",
+    "source": "EST",
+    "note": "LEDs light at once"
+   },
+   "filamentFall": {
+    "value": [
+     0.001,
+     0.001
+    ],
+    "unit": "s",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "lowBeam": {
+    "value": [
+     [
+      33000,
+      -0.95,
+      1.6,
+      0.9,
+      1.1,
+      4.5,
+      5.5
+     ],
+     [
+      12000,
+      -2.6,
+      0,
+      2.0,
+      3.6,
+      20,
+      21
+     ],
+     [
+      90,
+      6,
+      0,
+      6,
+      8,
+      14,
+      14
+     ]
+    ],
+    "unit": "cd; deg up, right; widths up, down, left, right",
+    "status": "estimated",
+    "source": "EST",
+    "note": "No photometry published for this lamp. Set to a good modern LED low beam"
+   },
+   "lowCut": {
+    "value": [
+     0.57,
+     15,
+     0.035,
+     0.01
+    ],
+    "unit": "deg; deg; deg; share",
+    "status": "estimated",
+    "source": "EST",
+    "note": "European low beam: flat on the left, rising 15 degrees on the right"
+   },
+   "highBeam": {
+    "value": [
+     [
+      75000,
+      -0.1,
+      0,
+      1.5,
+      1.5,
+      4.2,
+      4.2
+     ],
+     [
+      14000,
+      -1.8,
+      0,
+      2.6,
+      4.0,
+      19,
+      19
+     ]
+    ],
+    "unit": "cd; as above",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "headWatts": {
+    "value": [
+     36,
+     60
+    ],
+    "unit": "W",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "swivel": {
+    "value": [
+     15,
+     0.9
+    ],
+    "unit": "deg; -",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Adaptive Light Control: most the beam turns, and share of the bend angle at a point 1.5 s ahead"
+   },
+   "cornerSpeed": {
+    "value": 70,
+    "unit": "km/h",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Cornering light works below this speed"
+   },
+   "corner": {
+    "value": 2200,
+    "unit": "cd",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "drl": {
+    "value": 900,
+    "unit": "cd",
+    "status": "derived",
+    "source": "UN",
+    "note": "UN R148 allows 400 to 1200 cd"
+   },
+   "park": {
+    "value": 60,
+    "unit": "cd",
+    "status": "derived",
+    "source": "UN",
+    "note": "Light strips dimmed to position lamps"
+   },
+   "tail": {
+    "value": 9,
+    "unit": "cd",
+    "status": "derived",
+    "source": "UN",
+    "note": "UN R148 allows 4 to 17 cd"
+   },
+   "stop": {
+    "value": 130,
+    "unit": "cd",
+    "status": "derived",
+    "source": "UN",
+    "note": "60 to 260 cd"
+   },
+   "stop3": {
+    "value": 50,
+    "unit": "cd",
+    "status": "derived",
+    "source": "UN",
+    "note": "25 to 110 cd"
+   },
+   "rearTurn": {
+    "value": 160,
+    "unit": "cd",
+    "status": "derived",
+    "source": "UN",
+    "note": "50 to 500 cd"
+   },
+   "frontTurn": {
+    "value": 350,
+    "unit": "cd",
+    "status": "derived",
+    "source": "UN",
+    "note": "175 to 1000 cd"
+   },
+   "side": {
+    "value": 12,
+    "unit": "cd",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "reverse": {
+    "value": 300,
+    "unit": "cd",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "fog": {
+    "value": 220,
+    "unit": "cd",
+    "status": "derived",
+    "source": "UN"
+   },
+   "plate": {
+    "value": 4,
+    "unit": "cd",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "flashRate": {
+    "value": 90,
+    "unit": "per minute",
+    "status": "derived",
+    "source": "UN",
+    "note": "Regulation: 60 to 120"
+   },
+   "flashOn": {
+    "value": 0.5,
+    "unit": "-",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "essRate": {
+    "value": 4,
+    "unit": "per second",
+    "status": "derived",
+    "source": "UN",
+    "note": "UN R48: brake lamps flash at 4 Hz in an emergency stop"
+   },
+   "essFrom": {
+    "value": [
+     50,
+     6.0,
+     2.5
+    ],
+    "unit": "km/h; m/s^2; m/s^2",
+    "status": "derived",
+    "source": "UN",
+    "note": "Starts above the first two, ends below the third"
+   },
+   "stopPressure": {
+    "value": 150000,
+    "unit": "Pa",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "cancelAngle": {
+    "value": 45,
+    "unit": "deg",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "autoLux": {
+    "value": 1000,
+    "unit": "lx",
+    "status": "estimated",
+    "source": "EST",
+    "note": "Automatic headlight control"
+   },
+   "roadRL": {
+    "value": 0.012,
+    "unit": "cd/m^2/lx",
+    "status": "estimated",
+    "source": "EST"
+   },
+   "paintRL": {
+    "value": 0.18,
+    "unit": "cd/m^2/lx",
+    "status": "measured",
+    "source": "EST",
+    "note": "White paint"
+   }
+  }
+ },
+ "references": {
+  "note": "Used by the automated tests only. Not read by the physics.",
+  "CD": {
+   "source": "CD",
+   "t60": 3.3,
+   "t100": 7.0,
+   "quarter": 11.3,
+   "quarterMph": 128,
+   "stop70ft": 155,
+   "stop100ft": 291,
+   "skidpad": 1.05,
+   "skidRadiusFt": 150
+  },
+  "EDM": {
+   "source": "EDM",
+   "quarter": 11.4,
+   "quarterMph": 126.1,
+   "stop60ft": 110,
+   "skidpad": 1.07,
+   "skidRadiusFt": 100,
+   "t60": 3.8
+  },
+  "MT": {
+   "source": "MT",
+   "quarter": 11.2,
+   "quarterMph": 127.1
+  },
+  "BMW": {
+   "source": "BMW and its European release",
+   "t100kmh": 3.8,
+   "t200kmh": 11.7,
+   "topMph": 188,
+   "turning": 11.9,
+   "t50_75mph": 3.4
+  },
+  "FL": {
+   "source": "FL",
+   "kmh": [
+    50,
+    80,
+    100,
+    130,
+    160,
+    200,
+    250
+   ],
+   "t": [
+    1.7,
+    2.9,
+    3.7,
+    5.2,
+    7.1,
+    10.7,
+    18.3
+   ],
+   "g4_60_100": 2.5,
+   "g5_80_120": 3.1,
+   "g6_80_120": 6.1
+  }
+ }
+}
